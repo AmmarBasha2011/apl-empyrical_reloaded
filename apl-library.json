@@ -1,0 +1,20 @@
+{
+  "name": "empyrical_reloaded",
+  "package": "empyrical-reloaded",
+  "version": "1.0.0",
+  "title": "مكتبة empyrical_reloaded — مكتبة empyrical للغة APL للغة APL",
+  "description": "مكتبة empyrical للغة APL. كلمات عربية للغة APL تلف حزمة empyrical.",
+  "entry": "empyrical_reloaded_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "empyrical-reloaded"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "empyrical_reloaded"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-empyrical_reloaded"
+}
